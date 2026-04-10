@@ -3,13 +3,13 @@ import express from 'express';
 import Products from './Model/Products.js';
 import Reviews from './Model/Reviews.js';
 import Orders from './Model/Orders.js';
-import Customer from './Model/Customer.js';
+import Login from './Model/Login.js';
 import UserModel from './Model/User.js';
 import ProductRouter from './Routes/ProductRouter.js';
 import UserRouter from './Routes/UserRouter.js';
 import ReviewsRouter from './Routes/ReviewsRouter.js';
 import OrdersRouter from './Routes/OrdersRouter.js';
-import CustomerRouter from './Routes/CustomerRouter.js'
+import LoginRouter from './Routes/LoginRouter.js';
 import cors from "cors";
 import jwt from 'jsonwebtoken';
 connectDB();
@@ -20,7 +20,7 @@ app.use('/products', ProductRouter)
 app.use('/users', UserRouter)
 app.use('/reviews', ReviewsRouter )
 app.use('/orders', OrdersRouter)
-app.use('/customer', CustomerRouter)
+app.use('/login', LoginRouter)
 
 
 //--sign-up -- uers register
